@@ -18,6 +18,7 @@
 
 ### 变更
 
+- `polish-writing`：新增英文修订检索清单，补充逐句倒序阅读、被动语态、名词化、并列结构、冗余词、主谓一致、句末重点与摘要时态检查。
 - 技能重组为 engineering / productivity 两组，分组信息由 `.claude-plugin/marketplace.json` 承载。
 - `sync-writing-standards`：注入改为按 `## 节` 整节替换，`--file` 选择 `AGENTS.md` 或 `CLAUDE.md`。脚本改用 Node 并补单元测试。
 - `open-pr` 与 `merge-pr` 支持 GitHub 栈式 PR：合并前预检可合并性与 CI，确认 `MERGED` 后才删远端分支。
